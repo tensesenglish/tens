@@ -1,0 +1,6 @@
+{
+  "name": "English Tenses in Hindi",
+  "description": "Master all 12 English Tenses in Hindi with visual charts, formulas, bilingual examples, spelling rules, and interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

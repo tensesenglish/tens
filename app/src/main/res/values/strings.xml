@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">English Tenses in Hindi</string>
+    <string name="app_title_hindi">इंगलिश टेंस हिंदी में</string>
+    <string name="dashboard_welcome">नमस्ते! टेंस सीखना शुरू करें</string>
+    <string name="dashboard_subtitle">Master all 12 English Tenses step by step</string>
+    <string name="progress_label">आपकी प्रगति (Your Progress)</string>
+    <string name="quick_chart_cta">Master Tense Chart देखें</string>
+    <string name="toggle_theme_desc">Toggle Dark or Light Mode</string>
+    <string name="back_button_desc">Navigate back</string>
+    <string name="mark_completed">Mark as Completed • पूर्ण चिह्नित करें</string>
+    <string name="completed_badge">Completed ✓ • पाठ पूर्ण हुआ</string>
+    <string name="next_lesson">Next Lesson</string>
+    <string name="quick_quiz_title">Quick Quiz • अभ्यास प्रश्न</string>
+    <string name="examples_title">Examples • उदाहरण</string>
+    <string name="formulas_title">Formulas &amp; Structure • वाक्य रचना</string>
+    <string name="pehchan_title">पहचान (How to Identify)</string>
+</resources>
